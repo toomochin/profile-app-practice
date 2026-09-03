@@ -1,8 +1,8 @@
-# blade-app-practice
+# profile-app-practice
 
 ## 概要
 
-COACHTECH 教材 Tutorial 9-2「Bladeテンプレート ハンズオン演習」で作成した成果物です。
+COACHTECH 教材 Tutorial 9-1「Laravel基礎ハンズオン」で作成した成果物です。
 （**ここに、何を作ったかを1〜2行で書きましょう**）
 
 ## 使用技術
